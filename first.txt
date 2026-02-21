@@ -1,0 +1,83 @@
+top 10 must known concept as a backend developer.
+
+1. How the Web Actually Works.
+
+: HTTP methods, status codes, headers
+REST vs RPC vs GraphQL (trade-offs, not hype)
+Cookies vs sessions vs JWT
+Idempotency, retries, timeouts
+Backend devs debug protocols, not just code.
+
+2. Data Modeling & Database
+= aware of database
+
+: SQL deeply (joins, indexes, transactions)
+When to use NoSQL and when not to
+Normalization vs denormalization
+ACID, isolation levels, locking
+
+
+3. concurrency & parallelism
+
+= Parallelism ≠ Concurrency
+
+1. Parallelism :
+Doing multiple things at the same time
+Needs multiple CPU cores
+
+2.Concurrency:
+Dealing with multiple things at once
+Not necessarily at the same time
+
+. Why backend devs must care
+Handle many requests
+Share limited resources (DB, memory, files)
+Run long-lived processes
+
+
+: Threads vs event loops vs goroutines
+Race conditions & deadlocks
+Mutexes, locks, atomic operations
+Async I/O and backpressure
+
+4. System Design & trade-off
+: Monolith vs microservices
+Sync vs async communication
+Caching layers
+Read vs write optimization
+
+5. performance & scalability
+: Big-O in real systems
+Indexes and query plans
+Connection pooling
+Horizontal vs vertical scaling
+
+6.Security
+:Authentication vs authorization
+Hashing (bcrypt, argon2), never raw passwords
+SQL injection, XSS, CSRF
+Rate limiting, brute-force protection
+
+7.Error handling & reliability
+:Graceful degradation
+Retries with exponential backoff
+Circuit breakers
+Idempotent operations
+
+8.Observability
+:Structured logging
+Metrics (latency, error rates, saturation)
+Distributed tracing
+Alerting (not spammy alerts)
+
+9.Testing stratergy.
+: Unit vs integration vs contract tests
+Mocking external services
+Database testing strategies
+Load & stress testing basics
+
+10. Production mindset
+:Deployments & rollbacks
+Feature flags
+Backward compatibility
+Schema migrations
